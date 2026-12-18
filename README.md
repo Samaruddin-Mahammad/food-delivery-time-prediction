@@ -80,17 +80,8 @@ The models are evaluated using:
 
 ## 8. Project Screenshots
 
-Add screenshots of the following results:
-## Project Screenshots
 
 ![Notebook Charts](screenshots/notebook-charts.png)
-- Exploratory data analysis
-- Delivery time distribution
-- Actual vs predicted delivery time
-- Model performance comparison
-- Feature importance
-
-Store the screenshots in a folder named `screenshots/`.
 
 Example:
 
