@@ -80,9 +80,26 @@ The models are evaluated using:
 
 ## 8. Project Screenshots
 
+### 1. Delivery Time Distribution
+![Delivery Time Distribution](screenshots/Delivery%20time%20distribution.png)
 
-![Notebook Charts](screenshots/notebook-charts.png)
+### 2. Delivery Time by Weather
+![Delivery Time by Weather](screenshots/Delivery%20time%20by%20weather.png)
 
+### 3. Delivery Time by Traffic Density
+![Delivery Time by Traffic Density](screenshots/Delivery%20time%20by%20traffic%20density.png)
+
+### 4. Distance and Delivery Time
+![Distance and Delivery Time](screenshots/Distance%20and%20delivery%20time.png)
+
+### 5. Actual vs Predicted Delivery Time
+![Actual vs Predicted](screenshots/Actual%20vs%20predicted%20delivery%20time.png)
+
+### 6. Model Comparison
+![Model Comparison](screenshots/Model%20comparison%20chart.png)
+
+### 7. Top 15 Important Features
+![Feature Importance](screenshots/Top%2015%20Important%20Features.png)
 Example:
 
 ```text
