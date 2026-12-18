@@ -83,25 +83,24 @@ The models are evaluated using:
 ### 1. Delivery Time Distribution
 ![Delivery Time Distribution](screenshots/Delivery%20time%20distribution.png)
 
-### 2. Delivery Time by Weather
-![Delivery Time by Weather](screenshots/Delivery%20time%20by%20weather.png)
-<<<<<<< Updated upstream
-=======
-
-### 3. Delivery Time by Traffic Density
+### 2. Delivery Time by Traffic Density
 ![Delivery Time by Traffic Density](screenshots/Delivery%20time%20by%20traffic%20density.png)
+
+### 3. Delivery Time by Weather
+![Delivery Time by Weather](screenshots/Delivery%20time%20by%20weather.png)
 
 ### 4. Distance and Delivery Time
 ![Distance and Delivery Time](screenshots/Distance%20and%20delivery%20time.png)
 
-### 5. Actual vs Predicted Delivery Time
-![Actual vs Predicted](screenshots/Actual%20vs%20predicted%20delivery%20time.png)
+### 5. Model Comparison Chart
+![Model Comparison Chart](screenshots/Model%20comparison%20chart.png)
 
-### 6. Model Comparison
-![Model Comparison](screenshots/Model%20comparison%20chart.png)
+### 6. Top 15 Important Features
+![Top 15 Important Features](screenshots/Top%2015%20Important%20Features.png)
 
-### 7. Top 15 Important Features
-![Feature Importance](screenshots/Top%2015%20Important%20Features.png)
+### 7. Actual vs Predicted Delivery Time
+![Actual vs Predicted Delivery Time](screenshots/Actual%20vs%20predicted%20delivery%20time.png)
+
 - Exploratory data analysis
 - Delivery time distribution
 - Actual vs predicted delivery time
