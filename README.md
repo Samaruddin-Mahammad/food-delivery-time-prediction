@@ -1,77 +1,161 @@
-# Food Delivery Time Prediction Using Machine Learning
+# Food Delivery Time Prediction
 
 ## 1. Project Overview
 
-This project develops a machine learning system to predict food delivery time in minutes using historical food delivery data.
+Food Delivery Time Prediction is a Machine Learning project that aims to predict the estimated time required to deliver food orders to customers.
 
-The project investigates how delivery-related factors such as rider information, weather, traffic, vehicle condition and geographical distance relate to delivery time.
+The project analyses different factors related to food delivery, such as delivery person information, distance, weather conditions, traffic conditions and other available features.
+
+The goal is to develop a regression model that can estimate delivery time and help improve delivery planning and customer satisfaction.
 
 ## 2. Business Problem
 
-Food delivery companies need reliable delivery time estimates to improve customer satisfaction and delivery planning.
+Food delivery companies need accurate delivery time estimates to improve customer experience and operational efficiency.
 
-Incorrect estimates can lead to customer complaints and inefficient delivery operations.
+Incorrect delivery estimates can result in customer dissatisfaction and poor delivery planning.
 
-This project uses regression techniques to estimate delivery time based on available order and delivery information.
+This project uses historical delivery data and machine learning techniques to predict delivery time in minutes.
 
-## 3. Objectives
+## 3. Project Objectives
 
-- Clean and prepare the food delivery dataset.
-- Perform exploratory data analysis.
-- Engineer geographical and time-related features.
-- Develop a Linear Regression baseline.
-- Develop a Random Forest Regression model.
-- Compare model performance.
-- Identify important prediction features.
+- Analyse historical food delivery data.
+- Perform data cleaning and preprocessing.
+- Explore relationships between delivery features and delivery time.
+- Develop machine learning regression models.
+- Evaluate and compare model performance.
+- Identify important features affecting delivery time.
 
 ## 4. Dataset
 
-The project uses the Food Delivery Time Prediction dataset containing 45,593 training records and 20 original columns.
+**Dataset:** Food Delivery Time Prediction (`train.csv`)
 
-Target variable: `Time_taken(min)`.
+**Location:** `Data/train.csv`
 
-## 5. Technologies
+The dataset contains historical food delivery records, including information about delivery personnel, order details, environmental conditions and delivery time.
+
+**Target variable:** `Time_taken(min)`
+
+## 5. Technologies Used
 
 - Python
 - Pandas
 - NumPy
-- Plotly
+- Matplotlib / Plotly
 - Scikit-learn
 - Jupyter Notebook
-- GitHub
+- Git and GitHub
 
-## 6. Machine Learning Models
+## 6. Project Methodology
 
-1. Linear Regression
-2. Random Forest Regression
+The project follows these steps:
 
-## 7. Evaluation Metrics
+1. **Data Collection:** Load the food delivery dataset.
+2. **Data Inspection:** Examine dataset dimensions, columns, data types and missing values.
+3. **Data Cleaning:** Handle missing values, duplicates and inconsistent data.
+4. **Feature Engineering:** Prepare useful features for machine learning.
+5. **Exploratory Data Analysis:** Analyse delivery-time patterns using visualizations.
+6. **Data Preprocessing:** Prepare numerical and categorical features.
+7. **Model Training:** Train regression models to predict delivery time.
+8. **Model Evaluation:** Evaluate predictions using regression metrics.
+9. **Feature Importance:** Identify the features that contribute to model predictions.
 
-- Mean Absolute Error (MAE)
-- Root Mean Squared Error (RMSE)
-- R-squared (R²)
+## 7. Model Evaluation
 
-## 8. Project Workflow
+The models are evaluated using:
 
-1. Data loading
-2. Data inspection
-3. Data cleaning
-4. Feature engineering
-5. Exploratory data analysis
-6. Train-test split
-7. Data preprocessing
-8. Model training
-9. Model evaluation
-10. Feature importance analysis
+- **MAE (Mean Absolute Error):** Average absolute prediction error.
+- **MSE (Mean Squared Error):** Average squared prediction error.
+- **RMSE (Root Mean Squared Error):** Square root of the average squared prediction error.
+- **R² Score:** Measures how much variation in delivery time is explained by the model.
 
-## 9. Results
+### Model Performance
 
-Final model performance will be added after running the notebook.
+| Model | MAE | RMSE | R² Score |
+|---|---:|---:|---:|
+| Model 1 | Add result | Add result | Add result |
+| Model 2 | Add result | Add result | Add result |
+| Best Model | Add result | Add result | Add result |
 
-## 10. Conclusion
+*Replace the placeholders with your actual notebook results.*
 
-This project demonstrates how machine learning regression techniques can support food delivery time estimation and provide useful insights for delivery planning.
+## 8. Project Screenshots
 
-## 11. Author
+Add screenshots of the following results:
 
-Samaruddin Mahammad
+- Exploratory data analysis
+- Delivery time distribution
+- Actual vs predicted delivery time
+- Model performance comparison
+- Feature importance
+
+Store the screenshots in a folder named `screenshots/`.
+
+Example:
+
+```text
+screenshots/
+├── eda_overview.png
+├── delivery_time_distribution.png
+├── model_comparison.png
+├── model_evaluation.png
+└── feature_importance.png
+```
+
+## 9. Conclusion
+
+This project demonstrates how machine learning regression techniques can be used to estimate food delivery time from historical delivery data.
+
+The project includes data preprocessing, exploratory data analysis, feature engineering, model training and evaluation.
+
+The final model can help provide estimated delivery times and support better delivery planning.
+
+## 10. Repository Structure
+
+```text
+food-delivery-time-prediction/
+│
+├── Data/
+│   └── train.csv
+│
+├── Notebooks/
+│   └── Food-Delivery-Time-Prediction.ipynb
+│
+├── screenshots/
+│
+├── .gitignore
+├── README.md
+└── requirements.txt
+```
+
+## 11. How to Run the Project
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/Samaruddin-Mahammad/food-delivery-time-prediction.git
+```
+
+2. Open the project folder:
+
+```bash
+cd food-delivery-time-prediction
+```
+
+3. Install the required packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+4. Open Jupyter Notebook:
+
+```bash
+jupyter notebook
+```
+
+5. Open `Notebooks/Food-Delivery-Time-Prediction.ipynb` and run the cells.
+
+---
+
+**Project:** Food Delivery Time Prediction  
+**Author:** Samaruddin Mahammad
